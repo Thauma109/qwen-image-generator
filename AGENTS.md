@@ -1,5 +1,6 @@
 # Qwen Image Generator（AGENTS.md）
 
+Profile: general
 Apple Silicon 本地 Qwen-Image 2.1 生图 GUI：Python 3 标准库后端（零依赖）+ 单页 WebKit UI + Swift 外壳（macOS 15+）。
 
 ## 目录地图（禁扫 `models/`、`bin/`、`outputs/`、`tmp/`、`bench_out/`、`*.app/`、`launcher/.build/`）
@@ -22,3 +23,4 @@ python3 tools/verify.py                                          # Boot & Verify
 
 ## 协作闭环
 - 复杂改动先 3 行对齐（目标/范围/验收命令），窄改动后实跑 `python3 tools/verify.py`；修 Bug 抽隐式不变量补 Property/Guard Test；禁废话注释。
+- 提交、发 PR 或改完 Review 前统一走 `ship-gate`（独立盲审 + 硬验证 + 本地 commit，等明确确认后再 push）。
